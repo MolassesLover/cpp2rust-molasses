@@ -42,6 +42,7 @@ RUN cmake \
 	-D CMAKE_C_COMPILER="$(which clang-22)" \
 	-D CMAKE_CXX_COMPILER="$(which clang++-22)" \
 	.; \
-	cmake --build build -j$(nproc)
+	cmake --build build -j$(nproc); \
+	cmake --build build --target install -j$(nproc)
 
 WORKDIR /opt/workdir

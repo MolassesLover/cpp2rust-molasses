@@ -23,3 +23,4 @@ cmake \
 	.
 
 cmake --build build "-j$(nproc)"
+DESTDIR="/opt/installdir" cmake --build build --target install -j$(nproc)

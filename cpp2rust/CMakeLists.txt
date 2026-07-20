@@ -43,3 +43,7 @@ target_link_libraries(cpp2rust PRIVATE cpp2rust_core)
 
 add_clang_executable(cpp-rule-preprocessor PARTIAL_SOURCES_INTENDED cpp_rule_preprocessor.cpp)
 target_link_libraries(cpp-rule-preprocessor PRIVATE cpp2rust_core)
+
+install(TARGETS cpp2rust_core DESTINATION lib)
+install(TARGETS cpp2rust DESTINATION bin)
+install(TARGETS cpp-rule-preprocessor DESTINATION bin)

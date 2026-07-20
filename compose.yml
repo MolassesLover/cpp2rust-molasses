@@ -5,4 +5,5 @@ services:
       context: .
     volumes:
       - "$PWD:/opt/workdir"
+      - "$PWD/installdir:/opt/installdir"
     entrypoint: ./misc/containers/build.sh
