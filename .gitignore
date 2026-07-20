@@ -26,3 +26,6 @@ tmp
 *.BASE.*
 *.LOCAL.*
 *.REMOTE.*
+
+# Docker
+installdir
